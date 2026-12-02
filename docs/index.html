@@ -5,9 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>หน้าหลัก · Network &amp; Cloud Lab</title>
   <link rel="stylesheet" href="./assets/site.css">
-  <link rel="stylesheet" href="./assets/hero.css">
-  <script type="module" src="./assets/hero.js"></script>
-
 </head>
 <body>
   <a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
@@ -15,24 +12,18 @@
     <a class="brand" href="./"><img class="brand-emblem" src="./assets/images/rmuti-kkc-emblem.jpg" alt="ตรามหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน วิทยาเขตขอนแก่น"> Network &amp; Cloud Lab</a>
     <nav aria-label="เมนูรายวิชา"><a href="./" aria-current="page">หน้าหลัก</a><a href="./prepare/">เตรียมตัว</a><a href="./week-1/">สัปดาห์ 1</a><a href="./week-2/">สัปดาห์ 2</a><a href="./week-3/">สัปดาห์ 3</a><a href="./demo/">แดชบอร์ด</a></nav>
   </div></header>
-  <main class="shell" id="main"><section class="hero"><div class="hero-waves" id="hero-waves" aria-hidden="true"></div><div class="hero-copy">
-  <p class="label">ภาคปฏิบัติ · 3 สัปดาห์ · 9 ชั่วโมง</p>
-  <h1>ตรวจเครือข่าย<br>สร้างเว็บขึ้นคลาวด์</h1>
-  <p class="lead">ตามเส้นทางจากเบราว์เซอร์ถึงเซิร์ฟเวอร์ แล้วลงมือสร้างและเผยแพร่เว็บแสดงสถานะบริการของห้องแล็บ</p>
-  <div class="actions"><a class="button" href="./prepare/">เริ่มเตรียมตัว</a><a class="button secondary" href="./demo/">เปิดแดชบอร์ดตัวอย่าง</a></div>
-</div><div class="hero-terminal">
-  <div class="terminal-head"><span class="terminal-light" aria-hidden="true"></span>ทดสอบการโหลดข้อมูล</div>
-  <ul class="terminal-lines">
-    <li><span class="terminal-prompt" aria-hidden="true">&gt;</span><code>GET ./data/status.json</code></li>
-    <li><span class="terminal-ok">200</span><code>application/json</code></li>
-    <li><span class="terminal-missing">404</span><code>./data/missing.json</code></li>
-  </ul>
-</div></section>
-<section class="overview"><h2>แล็บรายสัปดาห์</h2><div class="grid">
-  <a class="week" href="./week-1/"><span class="label">สัปดาห์ 1</span><h3>อ่านหลักฐานเครือข่าย</h3><p>หา DNS และ TLS ใน Wireshark แล้วตรวจคำขอ HTTP ในเบราว์เซอร์</p></a>
-  <a class="week" href="./week-2/"><span class="label">สัปดาห์ 2</span><h3>สร้างแดชบอร์ด</h3><p>อ่าน JSON ผ่าน HTTP แล้วแสดงผลเมื่อโหลดสำเร็จหรือเกิดข้อผิดพลาด</p></a>
-  <a class="week" href="./week-3/"><span class="label">สัปดาห์ 3</span><h3>Deploy และไล่ปัญหา</h3><p>เผยแพร่เว็บบน GitHub Pages และวิเคราะห์คำขอที่ได้ 404</p></a>
-</div></section></main>
+  <main id="main">
+    <section class="shell" style="padding-top:2.2rem"><div class="hero">
+      <div><p class="label">ภาคปฏิบัติ · 3 สัปดาห์ · 9 ชั่วโมง</p><h1>ตรวจเครือข่าย<br>สร้างเว็บขึ้นคลาวด์</h1><p class="lead">เรียนจากหลักฐานจริงในเบราว์เซอร์และ Wireshark ก่อนลงมือพัฒนาและเผยแพร่แดชบอร์ดสถานะบริการด้วยทีมของคุณ</p><div class="actions"><a class="button" href="./prepare/">เริ่มเตรียมตัว</a><a class="button secondary" href="./demo/">เปิดแดชบอร์ดตัวอย่าง</a></div></div>
+      <div class="hero-terminal"><div class="terminal-head"><span class="terminal-light" aria-hidden="true"></span>Network Lab Console</div><ul class="terminal-lines"><li><span class="terminal-prompt" aria-hidden="true">&gt;</span><code>GET ./data/status.json</code></li><li><span class="terminal-ok">200</span><code>application/json</code></li><li><span class="terminal-missing">404</span><code>./data/missing.json</code></li></ul></div>
+    </div></section>
+    <section class="marquee" aria-label="หัวข้อที่เรียน"><div class="marquee-track"><span>WIRESHARK</span><span>DNS</span><span>TLS</span><span>HTTP</span><span>JAVASCRIPT</span><span>GITHUB PAGES</span><span>WIRESHARK</span><span>DNS</span><span>TLS</span><span>HTTP</span><span>JAVASCRIPT</span><span>GITHUB PAGES</span></div></section>
+    <section class="shell overview"><p class="section-kicker">BUILD YOUR EVIDENCE</p><h2>แล็บรายสัปดาห์</h2><div class="grid">
+      <a class="week" href="./week-1/"><span class="label">WEEK 01</span><h3>อ่านหลักฐานเครือข่าย</h3><p>หา DNS และ TLS ใน Wireshark แล้วตรวจคำขอ HTTP ในเบราว์เซอร์</p></a>
+      <a class="week" href="./week-2/"><span class="label">WEEK 02</span><h3>สร้างแดชบอร์ด</h3><p>อ่าน JSON ผ่าน HTTP แล้วแสดงผลเมื่อโหลดสำเร็จหรือเกิดข้อผิดพลาด</p></a>
+      <a class="week" href="./week-3/"><span class="label">WEEK 03</span><h3>Deploy และไล่ปัญหา</h3><p>เผยแพร่เว็บบน GitHub Pages และวิเคราะห์คำขอที่ได้ 404</p></a>
+    </div></section>
+  </main>
   <footer class="shell footer"><span>Network &amp; Cloud Lab</span><span>วิศวกรรมคอมพิวเตอร์ · RMUTI KKC</span></footer>
 </body>
 </html>
