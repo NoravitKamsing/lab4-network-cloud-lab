@@ -12,7 +12,13 @@ Network Management and Cloud Application Development · วิศวกรรม
 
 จากรากของ repo ให้รัน `node starter/serve.mjs docs` แล้วเปิด `http://localhost:4173/`
 
-เว็บใช้ HTML, CSS และ JavaScript แบบ static ต้นฉบับ Starter อยู่ใน `starter/` ส่วนไฟล์ที่เว็บแจกให้นักศึกษาอยู่ใน `docs/downloads/`
+เว็บบทเรียนใช้ HTML, CSS และ JavaScript แบบ static หน้าแรกใช้ React Bits Gradient Waves ในส่วนพื้นหลัง ต้นฉบับ Starter อยู่ใน `starter/` ส่วนไฟล์ที่เว็บแจกให้นักศึกษาอยู่ใน `docs/downloads/`
+
+## แก้ไขพื้นหลังหรือฟอนต์
+
+รัน `npm ci` แล้วใช้ `npm run build` เพื่อสร้างไฟล์ใน `docs/assets/` จากนั้น commit ผล build เพื่อให้ GitHub Pages เผยแพร่จาก `/docs` ได้โดยตรง แก้ค่าพื้นหลังได้ใน `src/hero.jsx`
+
+เว็บใช้ [Gradient Waves จาก React Bits](https://reactbits.dev/backgrounds/gradient-waves) และฟอนต์ [IBM Plex](https://github.com/IBM/plex) ไฟล์สัญญาอนุญาตอยู่ใน `docs/licenses/`
 
 ## เผยแพร่เว็บรายวิชา
 

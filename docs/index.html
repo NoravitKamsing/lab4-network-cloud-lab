@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>หน้าหลัก · Network &amp; Cloud Lab</title>
   <link rel="stylesheet" href="./assets/site.css">
+  <link rel="stylesheet" href="./assets/hero.css">
+  <script type="module" src="./assets/hero.js"></script>
 
 </head>
 <body>
@@ -13,17 +15,18 @@
     <a class="brand" href="./"><span aria-hidden="true" class="brand-icon">⌘</span> Network &amp; Cloud Lab</a>
     <nav aria-label="เมนูรายวิชา"><a href="./" aria-current="page">หน้าหลัก</a><a href="./prepare/">เตรียมตัว</a><a href="./week-1/">สัปดาห์ 1</a><a href="./week-2/">สัปดาห์ 2</a><a href="./week-3/">สัปดาห์ 3</a><a href="./demo/">แดชบอร์ด</a></nav>
   </div></header>
-  <main class="shell" id="main"><section class="hero"><div class="hero-copy">
+  <main class="shell" id="main"><section class="hero"><div class="hero-waves" id="hero-waves" aria-hidden="true"></div><div class="hero-copy">
   <p class="label">ภาคปฏิบัติ · 3 สัปดาห์ · 9 ชั่วโมง</p>
   <h1>ตรวจเครือข่าย<br>สร้างเว็บขึ้นคลาวด์</h1>
-  <p class="lead">ตามเส้นทางจากเบราว์เซอร์ถึงเซิร์ฟเวอร์ แล้วสร้างและเผยแพร่แดชบอร์ดสถานะบริการของห้องแล็บด้วยตัวเอง</p>
+  <p class="lead">ตามเส้นทางจากเบราว์เซอร์ถึงเซิร์ฟเวอร์ แล้วลงมือสร้างและเผยแพร่เว็บแสดงสถานะบริการของห้องแล็บ</p>
   <div class="actions"><a class="button" href="./prepare/">เริ่มเตรียมตัว</a><a class="button secondary" href="./demo/">เปิดแดชบอร์ดตัวอย่าง</a></div>
-</div><div class="hero-visual">
-  <div class="visual-head"><span>แดชบอร์ดสถานะบริการ</span><span>ตัวอย่าง</span></div>
-  <div class="visual-row"><i class="dot operational"></i><strong>เว็บรายวิชา</strong><span>ทำงานปกติ</span></div>
-  <div class="visual-row"><i class="dot degraded"></i><strong>บริการส่งงาน</strong><span>ตอบสนองช้า</span></div>
-  <div class="visual-row"><i class="dot down"></i><strong>ระบบแจ้งเตือน</strong><span>ปิดปรับปรุง</span></div>
-  <div class="visual-foot"><span>Browser</span><span>HTTPS</span><span>JSON</span></div>
+</div><div class="hero-terminal">
+  <div class="terminal-head"><span class="terminal-light" aria-hidden="true"></span>ทดสอบการโหลดข้อมูล</div>
+  <ul class="terminal-lines">
+    <li><span class="terminal-prompt" aria-hidden="true">&gt;</span><code>GET ./data/status.json</code></li>
+    <li><span class="terminal-ok">200</span><code>application/json</code></li>
+    <li><span class="terminal-missing">404</span><code>./data/missing.json</code></li>
+  </ul>
 </div></section>
 <section class="overview"><h2>แล็บรายสัปดาห์</h2><div class="grid">
   <a class="week" href="./week-1/"><span class="label">สัปดาห์ 1</span><h3>อ่านหลักฐานเครือข่าย</h3><p>หา DNS และ TLS ใน Wireshark แล้วตรวจคำขอ HTTP ในเบราว์เซอร์</p></a>
