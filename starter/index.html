@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สถานะบริการห้องแล็บ</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>สถานะบริการห้องแล็บ</h1>
+    <p>เลือกกรณีทดสอบแล้วดูคำขอในแท็บ Network</p>
+    <div class="actions">
+      <button type="button" data-source="./data/status.json">โหลดข้อมูล</button>
+      <button type="button" data-source="./data/missing.json">ทดสอบ 404</button>
+    </div>
+    <p id="status" role="status">เลือกกรณีทดสอบเพื่อเริ่ม</p>
+    <ul id="services"></ul>
+  </main>
+</body>
+</html>

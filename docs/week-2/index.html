@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สัปดาห์ 2 · Network &amp; Cloud Lab</title>
+  <link rel="stylesheet" href="../assets/site.css">
+
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+  <header class="top"><div class="shell bar">
+    <a class="brand" href="../"><span aria-hidden="true" class="brand-icon">⌘</span> Network &amp; Cloud Lab</a>
+    <nav aria-label="เมนูรายวิชา"><a href="../">หน้าหลัก</a><a href="../prepare/">เตรียมตัว</a><a href="../week-1/">สัปดาห์ 1</a><a href="../week-2/" aria-current="page">สัปดาห์ 2</a><a href="../week-3/">สัปดาห์ 3</a><a href="../demo/">แดชบอร์ด</a></nav>
+  </div></header>
+  <main class="shell" id="main"><header class="intro"><p class="label">สัปดาห์ 2 · 3 ชั่วโมง</p><h1>สร้างแดชบอร์ดข้อมูลสถานะ</h1><p class="lead">ใช้ JavaScript โหลดข้อมูลจำลองผ่าน HTTP แล้วทำให้ผู้ใช้รู้ว่ากำลังโหลด โหลดสำเร็จ หรือโหลดไม่สำเร็จ</p></header>
+<div class="lesson"><div class="lesson-body">
+<section class="panel"><h2>ขั้นตอนแล็บ</h2><ol class="steps"><li><h3>เปิดโค้ดตั้งต้น <span>25 นาที</span></h3><p>แตก ZIP แล้วรัน <code>node serve.mjs</code> จากโฟลเดอร์ที่แตก เปิด <code>http://localhost:4173/</code> และดูโครงสร้างข้อมูลใน <code>data/status.json</code></p></li><li><h3>ทำให้หน้าเว็บโหลดข้อมูล <span>65 นาที</span></h3><p>เติมส่วน TODO ใน <code>app.js</code> เรียก <code>fetch(source)</code> ตรวจ <code>response.ok</code> แล้วแปลง JSON และส่งรายการไปยัง <code>renderServices()</code> ใช้ฟังก์ชันแสดงสถานะที่ให้มา</p></li><li><h3>พัก <span>10 นาที</span></h3><p></p></li><li><h3>ทดสอบทั้งสองเส้นทาง <span>55 นาที</span></h3><p>กดโหลดข้อมูลสำเร็จและทดสอบ 404 ใช้ Network throttling เพื่อสังเกตข้อความระหว่างโหลด ตรวจว่าข้อความและรายการบนหน้าเปลี่ยนตรงกับผลของคำขอ</p></li><li><h3>เก็บหลักฐาน <span>25 นาที</span></h3><p>ตรวจ URL และรหัสตอบกลับใน Network แล้วบันทึกงานไว้สำหรับ deploy ในสัปดาห์ถัดไป</p></li></ol></section>
+<section class="panel"><h2>จุดตรวจ</h2><ul><li>คำขอสำเร็จแล้วแสดงรายการทั้งสามบริการ</li><li>กรณี 404 แสดงข้อความผิดพลาดและเริ่มลองโหลดใหม่ได้</li><li>ข้อมูลถูกโหลดผ่าน HTTP จาก path สัมพัทธ์</li></ul></section>
+</div><aside aria-label="ข้อมูลสำหรับทำแล็บ">
+<section class="panel"><h2>สิ่งที่ต้องส่ง</h2><p>ส่งโค้ดที่แก้แล้ว และภาพหน้าจอสองกรณี ได้แก่ โหลดข้อมูลสำเร็จและได้รับ 404 แนบ URL ของคำขอจาก Network ทั้งสองกรณี</p></section>
+<section class="panel"><h2>ไฟล์และเครื่องมือ</h2><div class="download-list"><a href="../downloads/starter.zip" download>โค้ดตั้งต้น (.zip)</a><a href="../demo/">ดูตัวอย่างผลลัพธ์</a></div></section>
+</aside></div><div class="pager"><a class="button secondary" href="../week-1/">กลับไปสัปดาห์ 1</a><a class="button" href="../week-3/">เปิดสัปดาห์ 3</a></div></main>
+  <footer class="shell footer"><span>Network &amp; Cloud Lab</span><span>วิศวกรรมคอมพิวเตอร์ · RMUTI KKC</span></footer>
+</body>
+</html>

@@ -1,2 +1,27 @@
-# lab4-network-cloud-lab
-Network Management and Cloud Application Development - RMUTI KKC
+# Network & Cloud Lab
+
+Network Management and Cloud Application Development · วิศวกรรมคอมพิวเตอร์ · RMUTI KKC
+
+เว็บรายวิชาภาคปฏิบัติสำหรับนักศึกษาปริญญาตรี ใช้แดชบอร์ดสถานะบริการห้องแล็บเป็นโจทย์ต่อเนื่อง 3 สัปดาห์ รวม 9 ชั่วโมง
+
+- สัปดาห์ 1 อ่าน DNS, TCP และ TLS ใน Wireshark แล้วตรวจ HTTP ในเบราว์เซอร์
+- สัปดาห์ 2 สร้างแดชบอร์ดด้วย JavaScript และข้อมูล JSON จำลอง
+- สัปดาห์ 3 เผยแพร่บน GitHub Pages และวิเคราะห์คำขอที่ได้ 404
+
+## เปิดทดสอบบนเครื่อง
+
+จากรากของ repo ให้รัน `node starter/serve.mjs docs` แล้วเปิด `http://localhost:4173/`
+
+เว็บใช้ HTML, CSS และ JavaScript แบบ static ต้นฉบับ Starter อยู่ใน `starter/` ส่วนไฟล์ที่เว็บแจกให้นักศึกษาอยู่ใน `docs/downloads/`
+
+## เผยแพร่เว็บรายวิชา
+
+ใน GitHub ไปที่ **Settings → Pages** เลือก **Deploy from a branch** แล้วเลือก branch **main** และโฟลเดอร์ **/docs** จากนั้นกด **Save**
+
+URL ของเว็บรายวิชาเมื่อเผยแพร่สำเร็จคือ [noravitkamsing.github.io/lab4-network-cloud-lab](https://noravitkamsing.github.io/lab4-network-cloud-lab/)
+
+## ไฟล์แล็บ
+
+- `lab-network.pcapng` เป็นข้อมูลจำลองสำหรับฝึกอ่าน DNS query/response, TCP three-way handshake และ TLS Client Hello ใช้ชื่อ `lab.example.test` กับ IP สำหรับเอกสารตัวอย่าง
+- `starter.zip` บรรจุต้นฉบับใน `starter/` เมื่ออัปเดตต้นฉบับ ให้สร้าง ZIP ใหม่ด้วย `Compress-Archive -Path starter/* -DestinationPath docs/downloads/starter.zip -Force` จากรากของ repo
+- เดโมใช้ข้อมูลสถานะจำลอง แต่ส่งคำขอ HTTP จริงทั้งสำหรับไฟล์ JSON และกรณี 404

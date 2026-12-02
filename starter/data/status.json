@@ -1,0 +1,16 @@
+{
+  "services": [
+    {
+      "name": "เว็บรายวิชา",
+      "state": "operational"
+    },
+    {
+      "name": "บริการส่งงาน",
+      "state": "degraded"
+    },
+    {
+      "name": "ระบบแจ้งเตือน",
+      "state": "down"
+    }
+  ]
+}

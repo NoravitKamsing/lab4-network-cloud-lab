@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>แดชบอร์ดตัวอย่าง · Network &amp; Cloud Lab</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+  <header class="top"><div class="shell bar">
+    <a class="brand" href="../"><span aria-hidden="true" class="brand-icon">⌘</span> Network &amp; Cloud Lab</a>
+    <nav aria-label="เมนูรายวิชา"><a href="../">หน้าหลัก</a><a href="../prepare/">เตรียมตัว</a><a href="../week-1/">สัปดาห์ 1</a><a href="../week-2/">สัปดาห์ 2</a><a href="../week-3/">สัปดาห์ 3</a><a href="../demo/" aria-current="page">แดชบอร์ด</a></nav>
+  </div></header>
+  <main class="shell" id="main"><header class="intro"><p class="label">เดโมสำหรับแล็บ</p><h1>แดชบอร์ดสถานะบริการ</h1><p class="lead">เลือกผลลัพธ์แล้วโหลดข้อมูลใหม่ จากนั้นเทียบสิ่งที่หน้าเว็บแสดงกับคำขอจริงในแท็บ Network</p></header>
+<div class="lesson"><div class="lesson-body"><section class="panel"><h2>สถานะบริการ</h2><div class="demo-controls"><label for="scenario">ผลลัพธ์ที่ต้องการทดสอบ</label><select id="scenario"><option value="./data/status.json">โหลดสำเร็จ · 200</option><option value="./data/missing.json">ไม่พบไฟล์ · 404</option></select><button class="button" id="reload" type="button">โหลดข้อมูลใหม่</button></div>
+<p id="feedback" class="feedback" role="status">กำลังเตรียมข้อมูล</p><p id="request" class="request"></p><ul id="services" class="services"></ul><noscript>เปิด JavaScript เพื่อใช้แดชบอร์ด</noscript></section>
+</div><aside aria-label="วิธีตรวจสอบ"><section class="panel"><h2>ดูใน DevTools</h2><ol><li>เปิดแท็บ Network</li><li>เลือกกรณีแล้วกดโหลดข้อมูลใหม่</li><li>ดู Request URL, Status และ Timing</li></ol><p>ค่าของสถานะบริการเป็นข้อมูลจำลอง คำขอ JSON เกิดขึ้นจริงเมื่อกดโหลด</p></section></aside></div></main>
+  <footer class="shell footer"><span>Network &amp; Cloud Lab</span><span>วิศวกรรมคอมพิวเตอร์ · RMUTI KKC</span></footer>
+</body>
+</html>

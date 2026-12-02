@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สัปดาห์ 3 · Network &amp; Cloud Lab</title>
+  <link rel="stylesheet" href="../assets/site.css">
+
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+  <header class="top"><div class="shell bar">
+    <a class="brand" href="../"><span aria-hidden="true" class="brand-icon">⌘</span> Network &amp; Cloud Lab</a>
+    <nav aria-label="เมนูรายวิชา"><a href="../">หน้าหลัก</a><a href="../prepare/">เตรียมตัว</a><a href="../week-1/">สัปดาห์ 1</a><a href="../week-2/">สัปดาห์ 2</a><a href="../week-3/" aria-current="page">สัปดาห์ 3</a><a href="../demo/">แดชบอร์ด</a></nav>
+  </div></header>
+  <main class="shell" id="main"><header class="intro"><p class="label">สัปดาห์ 3 · 3 ชั่วโมง</p><h1>Deploy และวิเคราะห์ 404</h1><p class="lead">เผยแพร่เว็บของกลุ่มให้เปิดได้จากเครื่องอื่น แล้วใช้หลักฐานจาก Network ระบุต้นเหตุเมื่อหน้าเว็บเปิดได้แต่ข้อมูลไม่มา</p></header>
+<div class="lesson"><div class="lesson-body">
+<section class="panel"><h2>ขั้นตอนแล็บ</h2><ol class="steps"><li><h3>เตรียม repo ของกลุ่ม <span>30 นาที</span></h3><p>สร้าง public repository บน GitHub และนำ <code>index.html</code>, <code>app.js</code>, <code>style.css</code> และโฟลเดอร์ <code>data/</code> ขึ้นไว้ที่รากของ <code>main</code></p></li><li><h3>เผยแพร่และทดสอบ <span>55 นาที</span></h3><p>ไปที่ Settings → Pages เลือก Deploy from a branch แล้วตั้ง <code>main</code> และ <code>/(root)</code> เมื่อระบบเผยแพร่เสร็จ เปิดลิงก์จากหน้าต่างส่วนตัวหรืออีกเครื่อง และตรวจการโหลด JSON</p></li><li><h3>พัก <span>10 นาที</span></h3><p></p></li><li><h3>ทดลองให้เกิด 404 และแก้ไข <span>55 นาที</span></h3><p>ในงานของกลุ่ม เปลี่ยน <code>./data/status.json</code> เป็น <code>./data/missing.json</code> แล้ว deploy อีกครั้ง เปิด Network เพื่อระบุ Request URL และ Status จากนั้นคืน path เดิมและตรวจผล เปรียบเทียบด้วยว่า <code>/data/status.json</code> จะชี้ไปที่ใดเมื่อเว็บอยู่ใต้ <code>/ชื่อ-repo/</code></p></li><li><h3>สรุปงานและเปรียบเทียบทางเลือก <span>30 นาที</span></h3><p>อธิบายว่า Pages และ Vercel ใช้โฮสต์เว็บได้อย่างไร Firebase เพิ่มบริการข้อมูลหรือยืนยันตัวตนได้ ส่วน Google Cloud และ Azure เป็นแพลตฟอร์มที่มีบริการหลายประเภท และ AWS S3 เป็นบริการจัดเก็บออบเจ็กต์</p></li></ol></section>
+<section class="panel"><h2>จุดตรวจ</h2><ul><li>คนที่ไม่อยู่ในกลุ่มเปิดเว็บได้</li><li>ระบุ path ที่ทำให้ได้ 404 จาก Request URL ได้</li><li>เปิด URL ที่ deploy แล้วอีกครั้งและตรวจว่า JSON โหลดสำเร็จหลังแก้ไข</li></ul></section>
+</div><aside aria-label="ข้อมูลสำหรับทำแล็บ">
+<section class="panel"><h2>สิ่งที่ต้องส่ง</h2><p>ส่ง URL ของเว็บที่ deploy แล้ว ภาพคำขอที่ได้ 404 และภาพหลังแก้ไข พร้อมระบุว่าคำขอเดิมชี้ไปที่ไหน และแก้อะไร</p></section>
+<section class="panel"><h2>ไฟล์และเครื่องมือ</h2><div class="download-list"><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site">คู่มือตั้งค่า GitHub Pages</a><a href="../demo/">เดโมสำหรับเทียบผล</a></div></section>
+</aside></div><div class="pager"><a class="button secondary" href="../week-2/">กลับไปสัปดาห์ 2</a><a class="button" href="../">กลับหน้าหลัก</a></div></main>
+  <footer class="shell footer"><span>Network &amp; Cloud Lab</span><span>วิศวกรรมคอมพิวเตอร์ · RMUTI KKC</span></footer>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สัปดาห์ 1 · Network &amp; Cloud Lab</title>
+  <link rel="stylesheet" href="../assets/site.css">
+
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+  <header class="top"><div class="shell bar">
+    <a class="brand" href="../"><span aria-hidden="true" class="brand-icon">⌘</span> Network &amp; Cloud Lab</a>
+    <nav aria-label="เมนูรายวิชา"><a href="../">หน้าหลัก</a><a href="../prepare/">เตรียมตัว</a><a href="../week-1/" aria-current="page">สัปดาห์ 1</a><a href="../week-2/">สัปดาห์ 2</a><a href="../week-3/">สัปดาห์ 3</a><a href="../demo/">แดชบอร์ด</a></nav>
+  </div></header>
+  <main class="shell" id="main"><header class="intro"><p class="label">สัปดาห์ 1 · 3 ชั่วโมง</p><h1>ตรวจสอบเครือข่าย</h1><p class="lead">ระบุ DNS, TCP และ TLS จากแพ็กเก็ต แล้วอธิบายว่าคำขอ HTTP สำเร็จหรือผิดพลาดจากหลักฐานในเบราว์เซอร์</p></header>
+<div class="lesson"><div class="lesson-body">
+<section class="panel"><h2>ขั้นตอนแล็บ</h2><ol class="steps"><li><h3>แยกบทบาทของแต่ละโปรโตคอล <span>30 นาที</span></h3><p>วาดลำดับการเชื่อมต่อจากการค้นชื่อโดเมน ไปถึง TCP, TLS และ HTTP สำหรับตัวอย่าง HTTPS ที่ใช้ TCP</p></li><li><h3>อ่านแพ็กเก็ตใน Wireshark <span>65 นาที</span></h3><p>เปิดไฟล์ตัวอย่าง แล้วใช้ตัวกรอง <code>dns</code>, <code>tcp.port == 443</code> และ <code>tls.handshake.type == 1</code> ทีละตัว จดชื่อที่ค้นหา ที่อยู่ IP ที่ DNS ตอบ และชื่อใน Client Hello</p></li><li><h3>พัก <span>10 นาที</span></h3><p></p></li><li><h3>ดูคำขอ HTTP จากเบราว์เซอร์ <span>55 นาที</span></h3><p>เปิดเดโมและแท็บ Network เลือกกรณีสำเร็จและกรณี 404 แล้วกดโหลดข้อมูลใหม่ในแต่ละกรณี เปรียบเทียบ Request URL, Status และ Timing</p></li><li><h3>สรุปหลักฐาน <span>20 นาที</span></h3><p>อธิบายว่าถ้า DNS หา IP ได้แล้ว แต่คำขอได้รับ 404 ควรกลับไปตรวจอะไรต่อ</p></li></ol></section>
+<section class="panel"><h2>จุดตรวจ</h2><ul><li>ระบุชื่อโดเมนและ IP จาก DNS ได้</li><li>ชี้แพ็กเก็ต TLS Client Hello ได้</li><li>แยกข้อมูลในแพ็กเก็ต TLS ออกจาก HTTP status ที่เบราว์เซอร์แสดงได้</li></ul></section>
+</div><aside aria-label="ข้อมูลสำหรับทำแล็บ">
+<section class="panel"><h2>สิ่งที่ต้องส่ง</h2><p>ส่งภาพที่ไฮไลต์ DNS และ TLS อย่างละหนึ่งรายการ พร้อมภาพ Network ของคำขอ JSON ระบุสิ่งที่เห็นและข้อสรุปในภาพละหนึ่งประโยค</p></section>
+<section class="panel"><h2>ไฟล์และเครื่องมือ</h2><div class="download-list"><a href="../downloads/lab-network.pcapng" download>ไฟล์จับแพ็กเก็ตจำลอง</a><a href="../demo/">แดชบอร์ดตัวอย่าง</a></div></section>
+</aside></div><div class="pager"><a class="button secondary" href="../prepare/">กลับไปหน้าเตรียมตัว</a><a class="button" href="../week-2/">เปิดสัปดาห์ 2</a></div></main>
+  <footer class="shell footer"><span>Network &amp; Cloud Lab</span><span>วิศวกรรมคอมพิวเตอร์ · RMUTI KKC</span></footer>
+</body>
+</html>
