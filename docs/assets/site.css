@@ -38,7 +38,7 @@ button, select { font: inherit; }
 .bar, nav, .brand, .actions, .pager { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; }
 .bar { min-height: 4.5rem; justify-content: space-between; padding-block: .7rem; }
 .brand { color: var(--ink); font-weight: 800; text-decoration: none; }
-.brand-icon { display: grid; place-items: center; width: 2.05rem; height: 2.05rem; background: var(--deep); color: var(--mint); border-radius: .4rem; }
+.brand-emblem { width: 2.25rem; height: 2.25rem; object-fit: cover; border-radius: 50%; background: #f5c51b; box-shadow: 0 0 0 1px #c89716; }
 nav a { font-size: .92rem; font-weight: 650; color: var(--muted); text-decoration: none; padding: .36rem .55rem; border-radius: .3rem; }
 nav a[aria-current], nav a:hover { color: #06554b; background: #e3f4ef; }
 main { padding-block: 2.2rem 3.2rem; }
